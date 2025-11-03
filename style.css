@@ -1,0 +1,107 @@
+/* Basic page layout */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* Card like container */
+.container {
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  width: 360px;
+  max-width: calc(100% - 40px);
+  text-align: center;
+}
+
+/* Input and button on one row */
+.input-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+input#taskInput {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+/* Primary add button */
+button#addBtn {
+  padding: 8px 14px;
+  background: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Task list */
+ul#taskList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each task row */
+li.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #f1f3f5;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Text for task; toggles to done */
+.task-text {
+  flex: 1;
+  text-align: left;
+  word-break: break-word;
+}
+
+/* Done state */
+.task-done {
+  text-decoration: line-through;
+  color: #6c757d;
+}
+
+/* Small action buttons */
+.task-actions button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  margin-left: 8px;
+}
+
+/* Delete button color */
+.task-actions .delete-btn {
+  color: #e02424;
+}
+
+/* Mark done button color */
+.task-actions .done-btn {
+  color: #0a8a00;
+}
+
+/* Make input and buttons accessible on small screens */
+@media (max-width: 420px) {
+  .container { width: calc(100% - 20px); padding: 16px; }
+  button#addBtn { padding: 8px 10px; }
+}
